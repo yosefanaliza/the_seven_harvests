@@ -1,0 +1,161 @@
+personal_id,first_name,last_name,gender,city,distance_km
+80001234,David,Cohen,male,Haifa,120
+80002345,Sarah,Levi,female,Eilat,350
+80003456,Michael,Katz,male,Tel Aviv,85
+80004567,Rachel,Ben-David,female,Beersheba,95
+80005678,Yosef,Mizrahi,male,Netanya,75
+80006789,Tamar,Avraham,female,Jerusalem,60
+80007890,Daniel,Goldstein,male,Ashdod,45
+80008901,Noa,Friedman,female,Ashkelon,55
+80009012,Avi,Shapiro,male,Kfar Saba,40
+80010123,Maya,Rosenberg,female,Ramat Gan,30
+80011234,Eitan,Weiss,male,Petah Tikva,35
+80012345,Shira,Klein,female,Rishon LeZion,25
+80013456,Amir,Schwartz,male,Rehovot,20
+80014567,Liora,Rubin,female,Herzliya,15
+80015678,Gal,Peretz,male,Raanana,18
+80016789,Yael,Kaplan,female,Holon,22
+80017890,Ori,Stein,male,Bat Yam,28
+80018901,Michal,Levy,female,Givatayim,12
+80019012,Tal,Cohen,male,Bnei Brak,17
+80020123,Dana,Barak,female,Kfar Yona,42
+80021234,Ron,Dahan,male,Netivot,110
+80022345,Shani,Vaknin,female,Sderot,105
+80023456,Omer,Biton,male,Ofakim,98
+80024567,Hila,Azoulay,female,Dimona,92
+80025678,Yonatan,Choen,male,Arad,88
+80026789,Inbal,Malka,female,Kiryat Gat,78
+80027890,Itay,Peretz,male,Ashdod,45
+80028901,Roni,David,female,Ashkelon,55
+80029012,Nadav,Mizrahi,male,Haifa,120
+80030123,Moran,Levi,female,Acre,135
+80031234,Doron,Katz,male,Nahariya,145
+80032345,Efrat,Cohen,female,Safed,155
+80033456,Shai,Ben-Ami,male,Tiberias,140
+80034567,Liat,Sasson,female,Beit Shean,125
+80035678,Alon,Golan,male,Afula,115
+80036789,Merav,Hadad,female,Nazareth,108
+80037890,Yuval,Ohayon,male,Karmiel,130
+80038901,Tali,Elbaz,female,Ma'alot,138
+80039012,Boaz,Amar,male,Kiryat Shmona,160
+80040123,Rotem,Biton,female,Metula,165
+80041234,Elad,Cohen,male,Rosh Pina,150
+80042345,Stav,Levi,female,Migdal,142
+80043456,Chen,Abutbul,male,Yavne,38
+80044567,Bar,Yosef,female,Gedera,48
+80045678,Nir,Saban,male,Kiryat Malachi,52
+80046789,Ayala,Aziz,female,Lod,32
+80047890,Eden,Peretz,male,Ramla,29
+80048901,Shir,Cohen,female,Modiin,50
+80049012,Noam,Levi,male,Beit Shemesh,58
+80050123,Adva,Katz,female,Kiryat Ono,14
+80051234,Idan,Ben-David,male,Or Yehuda,19
+80052345,Noy,Mizrahi,female,Yehud,21
+80053456,Guy,Avraham,male,Kfar Qasim,35
+80054567,Sapir,Goldstein,female,Rosh HaAyin,38
+80055678,Tom,Friedman,male,Shoham,45
+80056789,Keren,Shapiro,female,Mazkeret Batya,52
+80057890,Yarin,Rosenberg,male,Ness Ziona,27
+80058901,Hadar,Weiss,female,Gan Yavne,41
+80059012,Ariel,Klein,male,Palmahim,47
+80060123,Neta,Schwartz,female,Kiryat Ekron,36
+80061234,Yam,Rubin,male,Beer Yaakov,33
+80062345,Shaked,Peretz,female,Mazliah,44
+80063456,Lavi,Kaplan,male,Rishon LeZion,25
+80064567,Hadas,Stein,female,Ness Ziona,27
+80065678,Erez,Levy,male,Rehovot,20
+80066789,Noga,Cohen,female,Gedera,48
+80067890,Amit,Barak,male,Ashdod,45
+80068901,Yarden,Dahan,female,Ashkelon,55
+80069012,Raz,Vaknin,male,Netivot,110
+80070123,Maya,Biton,female,Ofakim,98
+80071234,Aviv,Azoulay,male,Beersheba,95
+80072345,Noa,Cohen,female,Dimona,92
+80073456,Jonathan,Malka,male,Arad,88
+80074567,Lia,Peretz,female,Eilat,350
+80075678,David,David,male,Tel Aviv,85
+80076789,Sara,Mizrahi,female,Haifa,120
+80077890,Michael,Levi,male,Jerusalem,60
+80078901,Ruth,Katz,female,Netanya,75
+80079012,Joseph,Ben-David,male,Ramat Gan,30
+80080123,Deborah,Avraham,female,Petah Tikva,35
+80081234,Samuel,Goldstein,male,Herzliya,15
+80082345,Miriam,Friedman,female,Raanana,18
+80083456,Isaac,Shapiro,male,Holon,22
+80084567,Leah,Rosenberg,female,Bat Yam,28
+80085678,Jacob,Weiss,male,Givatayim,12
+80086789,Rebecca,Klein,female,Bnei Brak,17
+80087890,Abraham,Schwartz,male,Kfar Yona,42
+80088901,Hannah,Rubin,female,Ashdod,45
+80089012,Moses,Peretz,male,Ashkelon,55
+80090123,Esther,Kaplan,female,Rehovot,20
+80091234,Aaron,Stein,male,Rishon LeZion,25
+80092345,Rachel,Levy,female,Herzliya,15
+80093456,Solomon,Cohen,male,Raanana,18
+80094567,Naomi,Barak,female,Holon,22
+80095678,Benjamin,Dahan,male,Netivot,110
+80096789,Judith,Vaknin,female,Sderot,105
+80097890,Elijah,Biton,male,Kiryat Gat,78
+80098901,Sarah,Azoulay,female,Dimona,92
+80099012,Joshua,Cohen,male,Arad,88
+80100123,Tamar,Malka,female,Eilat,350
+80101234,Nathan,Peretz,male,Haifa,120
+80102345,Dinah,David,female,Tel Aviv,85
+80103456,Caleb,Mizrahi,male,Jerusalem,60
+80104567,Abigail,Levi,female,Netanya,75
+80105678,Gideon,Katz,male,Ramat Gan,30
+80106789,Bathsheba,Ben-David,female,Petah Tikva,35
+80107890,Asher,Avraham,male,Herzliya,15
+80108901,Zipporah,Goldstein,female,Raanana,18
+80109012,Reuben,Friedman,male,Holon,22
+80110123,Dina,Shapiro,female,Bat Yam,28
+80111234,Simeon,Rosenberg,male,Givatayim,12
+80112345,Jael,Weiss,female,Bnei Brak,17
+80113456,Judah,Klein,male,Kfar Yona,42
+80114567,Michal,Schwartz,female,Ashdod,45
+80115678,Levi,Rubin,male,Ashkelon,55
+80116789,Hadassah,Peretz,female,Rehovot,20
+80117890,Ephraim,Kaplan,male,Rishon LeZion,25
+80118901,Shoshana,Stein,female,Herzliya,15
+80119012,Manasseh,Levy,male,Raanana,18
+80120123,Avigail,Cohen,female,Holon,22
+80121234,Dan,Barak,male,Netivot,110
+80122345,Yocheved,Dahan,female,Sderot,105
+80123456,Naphtali,Vaknin,male,Kiryat Gat,78
+80124567,Devorah,Biton,female,Dimona,92
+80125678,Gad,Azoulay,male,Arad,88
+80126789,Rivka,Cohen,female,Eilat,350
+80127890,Issachar,Malka,male,Haifa,120
+80128901,Peninnah,Peretz,female,Tel Aviv,85
+80129012,Zebulun,David,male,Jerusalem,60
+80130123,Hagar,Mizrahi,female,Netanya,75
+80131234,Enoch,Levi,male,Ramat Gan,30
+80132345,Keturah,Katz,female,Petah Tikva,35
+80133456,Lamech,Ben-David,male,Herzliya,15
+80134567,Adah,Avraham,female,Raanana,18
+80135678,Noah,Goldstein,male,Holon,22
+80136789,Zillah,Friedman,female,Bat Yam,28
+80137890,Shem,Shapiro,male,Givatayim,12
+80138901,Naamah,Rosenberg,female,Bnei Brak,17
+80139012,Ham,Weiss,male,Kfar Yona,42
+80140123,Sarai,Klein,female,Ashdod,45
+80141234,Japheth,Schwartz,male,Ashkelon,55
+80142345,Milcah,Rubin,female,Rehovot,20
+80143456,Terah,Peretz,male,Rishon LeZion,25
+80144567,Iscah,Kaplan,female,Herzliya,15
+80145678,Lot,Stein,male,Raanana,18
+80146789,Basemath,Levy,female,Holon,22
+80147890,Ishmael,Cohen,male,Netivot,110
+80148901,Mahalath,Barak,female,Sderot,105
+80149012,Edom,Dahan,male,Kiryat Gat,78
+80150123,Timna,Vaknin,female,Dimona,92
+80151234,Eliphaz,Biton,male,Arad,88
+80152345,Bashemath,Azoulay,female,Eilat,350
+80153456,Reuel,Cohen,male,Haifa,120
+80154567,Judith,Malka,female,Tel Aviv,85
+80155678,Gatam,Peretz,male,Jerusalem,60
+80156789,Aholibamah,David,female,Netanya,75
+80157890,Jeush,Mizrahi,male,Ramat Gan,30
+80158901,Oholibamah,Levi,female,Petah Tikva,35
+80159012,Korah,Katz,male,Herzliya,15
+80160123,Magdiel,Ben-David,female,Raanana,18
